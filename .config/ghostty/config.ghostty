@@ -1,0 +1,9 @@
+background = #000
+background-opacity = 0.8
+window-decoration = true
+window-padding-balance = true
+
+
+font-family = "CaskaydiaMono Nerd Font"
+font-style = regular
+mouse-hide-while-typing=true

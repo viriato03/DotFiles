@@ -1,0 +1,78 @@
+/* --- ROFI CONFIGURATION --- */
+configuration {
+    modi: "drun,run";
+    show-icons: true;
+    display-drun: "  Apps";
+    display-run: "  Run";
+    drun-display-format: "{icon} {name}";
+    font: "JetBrainsMono Nerd Font 12";
+}
+
+/* --- IMPORT PYWAL COLORS --- */
+@import "~/.cache/wal/colors-rofi-dark.rasi"
+
+/* --- MAIN WINDOW LAYOUT --- */
+window {
+    width: 35%;
+    border: 2px;
+    border-color: @selected-active-background;
+    border-radius: 12px;
+    background-color: @background;
+    padding: 15px;
+}
+
+/* --- SEARCH BAR --- */
+inputbar {
+    background-color: transparent;
+    text-color: @foreground;
+    border-radius: 8px;
+    padding: 12px;
+    margin: 0px 0px 15px 0px;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @selected-active-background;
+    padding: 0px 10px 0px 0px;
+}
+
+entry {
+    text-color: @foreground;
+    placeholder: "Search...";
+    placeholder-color: @foreground;
+}
+
+/* --- LIST OF APPS --- */
+listview {
+    lines: 8;
+    columns: 1;
+    background-color: transparent;
+    border: 0px;
+    spacing: 5px;
+    scrollbar: false;
+}
+
+/* --- INDIVIDUAL APP ITEMS --- */
+element {
+    padding: 10px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected {
+    background-color: @selected-active-background;
+    text-color: @background;
+}
+
+element-icon {
+    size: 24px;
+    padding: 0px 10px 0px 0px;
+    background-color: transparent;
+}
+
+element-text {
+    vertical-align: 0.5;
+    background-color: transparent;
+    text-color: inherit;
+}

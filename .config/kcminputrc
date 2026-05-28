@@ -1,0 +1,10 @@
+[Libinput][1133][16505][Logitech G Pro ]
+PointerAcceleration=0.400
+PointerAccelerationProfile=1
+
+[Libinput][13364][53296][Keychron  Keychron Link ]
+PointerAcceleration=0.000
+PointerAccelerationProfile=1
+
+[Mouse]
+cursorTheme=breeze_cursors

@@ -1,0 +1,67 @@
+# Ignore everything by default
+*
+
+# Exclude .gitignore itself
+!.gitignore
+
+# Exclude config files in the home directory
+!.zshrc
+# !.bashrc
+# !.gitconfig
+
+# Exclude .config and all its contents
+!.config/
+!.config/**
+
+# --- Exclude specific large/cache/log files & directories ---
+
+# Heavy/private browser or chat profiles
+.config/zen/
+.config/discord/
+.config/mozilla/
+.config/chromium/
+.config/google-chrome/
+.config/BraveSoftware/
+
+# Ignore everything under VS Code / Code - OSS directories by default
+.config/Code/*
+.config/Code - OSS/*
+
+# Allow the User directories
+!.config/Code/User/
+!.config/Code - OSS/User/
+
+# Ignore all user state/workspace data inside User/
+.config/Code/User/*
+.config/Code - OSS/User/*
+
+# But allow settings, keybindings, and snippets
+!.config/Code/User/settings.json
+!.config/Code/User/keybindings.json
+!.config/Code/User/snippets/
+!.config/Code/User/snippets/**
+!.config/Code - OSS/User/settings.json
+!.config/Code - OSS/User/keybindings.json
+!.config/Code - OSS/User/snippets/
+!.config/Code - OSS/User/snippets/**
+
+
+# Go telemetry
+.config/go/telemetry/
+
+# Antigravity/Antigravity IDE runtime and cache directories
+.config/Antigravity*/
+
+
+
+# Temporary, log, and database journal files
+**/*.log
+**/*.tmp
+**/*.bak
+**/*.swp
+**/*~
+**/*.db-shm
+**/*.db-wal
+**/*.lock
+**/*cookie
+

@@ -1,0 +1,159 @@
+/* =========================================
+ * WAYBAR STYLE CONFIGURATION
+ * Built By CarlosBaco, unified look
+ * ========================================= */
+
+
+/* --- 1. GLOBALS & PYWAL --- */
+@import url("file:///home/carlos/.cache/wal/colors-waybar.css");
+
+* {
+    font-family: "Fira Sans Semibold", "Symbols Nerd Font","Fira Sans Semibold", FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    border: none;
+    border-radius: 0px;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+window#waybar {
+    background-color: transparent;
+}
+
+/* --- 2. THE UNIFIED PILL WRAPPERS --- */
+.modules-left,
+.modules-right {
+    background-color: @background; /* The color of the main pill */
+    border-radius: 20px;
+    margin: 8px 12px 0px 12px;     /*top rigth botton left*/
+    padding: 2px 15px;
+}
+
+/* Ensure Center module (workspaces) has breathing room */
+.modules-center {
+    margin: 8px 0px 0px 0px;
+}
+
+/* --- 3. ALL STANDARD ICONS --- */
+#custom-appmenu,
+#custom-gemini,
+#custom-refresh,
+#custom-wallpaper,
+#custom-updates,
+#pulseaudio,
+#bluetooth,
+#battery,
+#network,
+#disk,
+#cpu,
+#memory,
+#custom-cliphist,
+#custom-exit,
+#custom-nautilus,
+#clock {
+    color: @foreground;
+    font-size: 16px;
+    margin: 0px 8px; /* Spacing between icons inside the pill */
+    background-color: transparent; 
+}
+
+/* --- 4. MODULE-SPECIFIC BEHAVIORS --- */
+
+/* Window Title (Left side) */
+#window {
+    color: @foreground;
+    font-size: 14px;
+    margin: 0px 8px;
+    background-color: transparent;
+}
+
+/* Active Window Title should disappear when desktop is empty */
+window#waybar.empty #window {
+    color: transparent;
+}
+
+/* Hover effects for clickable custom buttons */
+#custom-appmenu:hover,
+#custom-gemini:hover,
+#custom-refresh:hover,
+#custom-wallpaper:hover,
+#custom-cliphist:hover,
+#custom-nautilus:hover,
+#custom-exit:hover {
+    color: @color11; /* Highlight color when hovered */
+    transition: color 0.3s ease;
+}
+
+/* Updates Module Colors */
+#custom-updates.green { color: #0fce0f; }
+#custom-updates.yellow { color: #ff9a3c; }
+#custom-updates.red { color: #dc2f2f; }
+
+/* PulseAudio Mute state */
+#pulseaudio.muted {
+    color: #dc2f2f;
+}
+
+/* Hypridle (Caffeine Button) */
+#custom-hypridle {
+    font-size: 16px;
+    margin: 0px 8px;
+    background-color: transparent;
+    color: #dc2f2f; /* Red when Active (Blocking sleep) */
+}
+
+#custom-hypridle.deactivated {
+    color: @foreground; /* Normal when allowed to sleep */
+}
+
+/* Battery Critical Blink Animation */
+@keyframes blink {
+    to { color: #f53c3c; }
+}
+
+#battery.critical:not(.charging) {
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/* --- 5. WORKSPACES (Center Pill) --- */
+#workspaces {
+    background-color: @background; 
+    padding: 5px 8px;          
+    border-radius: 20px;       
+}
+
+#workspaces button {
+    padding: 0px;
+    margin: 6px 4px;           
+    font-size: 0px;            
+    background-color: @color4; 
+    min-height: 17px;          
+    min-width: 12px;           
+    border-radius: 6px;       
+    transition: all 0.3s cubic-bezier(.55,-0.68,.48,1.68); 
+}
+
+#workspaces button.active {
+    background-color: @color2; 
+    min-width: 38px;           
+    border-radius: 14px;       
+}
+
+#workspaces button:hover {
+    background: @color6; 
+}
+
+/* --- 6. TOOLTIPS --- */
+tooltip {
+    border-radius: 10px;
+    background-color: @background;
+    border: 2px solid @color2; /* Adds a nice Pywal border to tooltips */
+    padding: 10px;
+}
+
+tooltip label {
+    color: @foreground;
+}
