@@ -109,4 +109,7 @@ export LANG=en_US.UTF-8
 export PATH="/home/carlos/.local/bin:$PATH"
 export PATH="/home/carlos/.local/bin:$PATH"
 
-source = ~/.macalias
+
+if [ -f ~/.macalias ]; then
+    source ~/.macalias
+fi

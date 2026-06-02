@@ -23,6 +23,7 @@
 .config/google-chrome/
 .config/BraveSoftware/
 .config/hypr/monitors.conf
+.config/hypr/monitors.lua
 # Ignore everything under VS Code / Code - OSS directories by default
 .config/Code/*
 .config/Code - OSS/*
