@@ -37,8 +37,14 @@ window#waybar {
 #custom-appmenu,
 #custom-gemini,
 #custom-refresh,
-#custom-wallpaper,
 #custom-updates,
+#group-settings,
+#custom-settings-icon,
+#custom-brightness-gui,
+#custom-waypaper,
+#custom-nwg-look,
+#custom-baobab,
+#custom-github,
 #pulseaudio,
 #bluetooth,
 #battery,
@@ -53,6 +59,7 @@ window#waybar {
     color: @foreground;
     font-size: 16px;
     margin: 0px 8px; /* Spacing between icons inside the pill */
+    padding: 0px 2px; /* Adds strict boundaries to the icon hitboxes */
     background-color: transparent; 
 }
 
@@ -72,6 +79,12 @@ window#waybar.empty #window {
 }
 
 /* Hover effects for clickable custom buttons */
+#custom-brightness-gui:hover,
+#custom-settings-icon:hover,
+#custom-waypaper:hover,
+#custom-nwg-look:hover,
+#custom-github:hover,
+#custom-baobab:hover,
 #custom-appmenu:hover,
 #custom-gemini:hover,
 #custom-refresh:hover,

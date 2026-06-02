@@ -5,7 +5,7 @@
 //    \_/\_/ \__,_|\__, |_.__/ \__,_|_|    
 //                 |___/                   
 //  
-// by Stephan Raabe (2023) 
+// by CarlosBaco
 // ----------------------------------------------------- 
 //
 {
@@ -35,8 +35,7 @@
         "custom/appmenu",
         // "custom/gemini",
         "custom/nautilus",
-        "custom/refresh",
-        "custom/wallpaper",
+        "group/settings",
         "hyprland/window"
     ],
 

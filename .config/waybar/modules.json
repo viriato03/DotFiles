@@ -81,19 +81,12 @@
         "exec": "~/.config/waybar/scripts/updates.sh",
         "interval": 3600,
         "signal": 8,
-        "on-click": "ghostty -e yay -Syu && pkill -SIGRTMIN+8 waybar && notify-send 'Updates Complete'",
+        "on-click": "ghostty -e yay -Syu --noconfirm && pkill -SIGRTMIN+8 waybar && notify-send 'Updates Complete'",
         "on-click-rigth":"~/.config/waybar/scripts/updates.sh",
         "tooltip": true
     },
     
-    // Wallpaper
-    "custom/wallpaper": {
-        "format": "",
-        "on-click": "waypaper",
-        "tooltip-format": "Left: Select a wallpaper"
-    },
-
-    
+     
     // Calculator
     "custom/calculator": {
         "format": "",
@@ -244,18 +237,50 @@
 
     // Group Settings
     "group/settings": {
-        "orientation": "inherit",
+        "orientation": "horizontal",
         "drawer": {
-            "transition-duration": 300,
-            "children-class": "not-memory",
-            "transition-left-to-right": true
-        },            
+            "transition-duration": 500,
+            "transition-left-to-right": false
+        },
         "modules": [
-            "custom/settings",
-            "custom/waybarthemes",
-            "custom/wallpaper",
-            "custom/ml4w-hyprland-settings"
+            "custom/settings-icon",
+            "custom/refresh",
+            "custom/waypaper",
+            "custom/nwg-look",
+            "custom/baobab",
+            "custom/brightness-gui",
+            "custom/github"
         ]
+    },
+
+    "custom/brightness-gui": {
+        "format": "󰃠",
+        "on-click": "gddccontrol",
+        "tooltip-format": "Monitor Brightness"
+    },
+    "custom/github": {
+        "format": "",
+        "on-click": "xdg-open https://github.com/",
+        "tooltip-format": "God Knows Why GitHub"
+    },
+    "custom/settings-icon": {
+        "format": "",
+        "tooltip-format": "CarlosBaco is King\nPray for his Glory\nPraise his Name and his Eternal Reign\nLong Live CarlosBaco"
+    },
+    "custom/waypaper": {
+        "format": "",
+        "on-click": "waypaper",
+        "tooltip-format": "Wallpaper"
+    },
+    "custom/nwg-look": {
+        "format": "",
+        "on-click": "nwg-look",
+        "tooltip-format": "Appearance"
+    },
+    "custom/baobab": {
+        "format": "",
+        "on-click": "baobab",
+        "tooltip-format": "Disk Usage"
     },
 
     // Network
